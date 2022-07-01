@@ -9,4 +9,5 @@ Initial integration and setup of the ESP8266 - D1 Mini
 5. https://github.com/a-maze-1ng/ESP8266_D1-Mini/blob/main/pic/Setup_Arduino_IDE_05.png
 
 # credentials.h
-* Create credentials.h in ~:\Users\USER\Documents\ArduinoData\packages\esp8266\hardware\esp8266\3.0.2\libraries\ESP8266WiFi\src
+* Create credentials.h in:
+~:\Users\USER\Documents\ArduinoData\packages\esp8266\hardware\esp8266\3.0.2\libraries\ESP8266WiFi\src
