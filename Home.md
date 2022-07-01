@@ -1,3 +1,9 @@
 Welcome to the ESP8266_D1-Mini wiki!
 
 # Arduino IDE - Setup
+
+1. https://github.com/a-maze-1ng/ESP8266_D1-Mini/blob/main/pic/Setup_Arduino_IDE_01.png
+2. https://github.com/a-maze-1ng/ESP8266_D1-Mini/blob/main/pic/Setup_Arduino_IDE_02.png
+3. https://github.com/a-maze-1ng/ESP8266_D1-Mini/blob/main/pic/Setup_Arduino_IDE_03.png
+4. https://github.com/a-maze-1ng/ESP8266_D1-Mini/blob/main/pic/Setup_Arduino_IDE_04.png
+5. https://github.com/a-maze-1ng/ESP8266_D1-Mini/blob/main/pic/Setup_Arduino_IDE_05.png
